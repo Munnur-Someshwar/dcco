@@ -1,0 +1,84 @@
+#! /d/a/fpga-toolchain-build/fpga-toolchain-build/iverilog/_install/bin/vvp
+:ivl_version "11.0 (stable)" "(d3b0992)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\system.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\va_math.vpi";
+S_0000016b6ab5bbc0 .scope module, "half_adder_nand" "half_adder_nand" 2 10;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /INPUT 1 "b";
+    .port_info 2 /OUTPUT 1 "sum";
+    .port_info 3 /OUTPUT 1 "carry";
+o0000016b6aba7008 .functor BUFZ 1, C4<z>; HiZ drive
+v0000016b6abf07b0_0 .net "a", 0 0, o0000016b6aba7008;  0 drivers
+o0000016b6aba7038 .functor BUFZ 1, C4<z>; HiZ drive
+v0000016b6abefdb0_0 .net "b", 0 0, o0000016b6aba7038;  0 drivers
+v0000016b6abefb30_0 .net "carry", 0 0, L_0000016b6abf0cd0;  1 drivers
+v0000016b6abf03f0_0 .net "sum", 0 0, L_0000016b6abf0bf0;  1 drivers
+v0000016b6abf0490_0 .net "w1", 0 0, L_0000016b6ab72df0;  1 drivers
+v0000016b6abf05d0_0 .net "w2", 0 0, L_0000016b6aba48e0;  1 drivers
+v0000016b6abefd10_0 .net "w3", 0 0, L_0000016b6abf09f0;  1 drivers
+S_0000016b6ab5bd50 .scope module, "g1" "my_nand" 2 17, 2 2 0, S_0000016b6ab5bbc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_0000016b6ab72bb0 .functor AND 1, o0000016b6aba7008, o0000016b6aba7038, C4<1>, C4<1>;
+L_0000016b6ab72df0 .functor NOT 1, L_0000016b6ab72bb0, C4<0>, C4<0>, C4<0>;
+v0000016b6aba51c0_0 .net *"_ivl_0", 0 0, L_0000016b6ab72bb0;  1 drivers
+v0000016b6ab72510_0 .net "p", 0 0, o0000016b6aba7008;  alias, 0 drivers
+v0000016b6ab725b0_0 .net "q", 0 0, o0000016b6aba7038;  alias, 0 drivers
+v0000016b6ab72650_0 .net "r", 0 0, L_0000016b6ab72df0;  alias, 1 drivers
+S_0000016b6ab726f0 .scope module, "g2" "my_nand" 2 20, 2 2 0, S_0000016b6ab5bbc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_0000016b6aba47e0 .functor AND 1, o0000016b6aba7008, L_0000016b6ab72df0, C4<1>, C4<1>;
+L_0000016b6aba48e0 .functor NOT 1, L_0000016b6aba47e0, C4<0>, C4<0>, C4<0>;
+v0000016b6ab72880_0 .net *"_ivl_0", 0 0, L_0000016b6aba47e0;  1 drivers
+v0000016b6ab72920_0 .net "p", 0 0, o0000016b6aba7008;  alias, 0 drivers
+v0000016b6abf0030_0 .net "q", 0 0, L_0000016b6ab72df0;  alias, 1 drivers
+v0000016b6abf0710_0 .net "r", 0 0, L_0000016b6aba48e0;  alias, 1 drivers
+S_0000016b6aba42a0 .scope module, "g3" "my_nand" 2 21, 2 2 0, S_0000016b6ab5bbc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_0000016b6abf0870 .functor AND 1, L_0000016b6ab72df0, o0000016b6aba7038, C4<1>, C4<1>;
+L_0000016b6abf09f0 .functor NOT 1, L_0000016b6abf0870, C4<0>, C4<0>, C4<0>;
+v0000016b6abf0670_0 .net *"_ivl_0", 0 0, L_0000016b6abf0870;  1 drivers
+v0000016b6abf00d0_0 .net "p", 0 0, L_0000016b6ab72df0;  alias, 1 drivers
+v0000016b6abf0210_0 .net "q", 0 0, o0000016b6aba7038;  alias, 0 drivers
+v0000016b6abf02b0_0 .net "r", 0 0, L_0000016b6abf09f0;  alias, 1 drivers
+S_0000016b6aba4430 .scope module, "g4" "my_nand" 2 24, 2 2 0, S_0000016b6ab5bbc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_0000016b6abf0a60 .functor AND 1, L_0000016b6aba48e0, L_0000016b6abf09f0, C4<1>, C4<1>;
+L_0000016b6abf0bf0 .functor NOT 1, L_0000016b6abf0a60, C4<0>, C4<0>, C4<0>;
+v0000016b6abef8b0_0 .net *"_ivl_0", 0 0, L_0000016b6abf0a60;  1 drivers
+v0000016b6abefa90_0 .net "p", 0 0, L_0000016b6aba48e0;  alias, 1 drivers
+v0000016b6abeff90_0 .net "q", 0 0, L_0000016b6abf09f0;  alias, 1 drivers
+v0000016b6abf0530_0 .net "r", 0 0, L_0000016b6abf0bf0;  alias, 1 drivers
+S_0000016b6aba45c0 .scope module, "g5" "my_nand" 2 27, 2 2 0, S_0000016b6ab5bbc0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_0000016b6abf0c60 .functor AND 1, L_0000016b6ab72df0, L_0000016b6ab72df0, C4<1>, C4<1>;
+L_0000016b6abf0cd0 .functor NOT 1, L_0000016b6abf0c60, C4<0>, C4<0>, C4<0>;
+v0000016b6abf0170_0 .net *"_ivl_0", 0 0, L_0000016b6abf0c60;  1 drivers
+v0000016b6abf0350_0 .net "p", 0 0, L_0000016b6ab72df0;  alias, 1 drivers
+v0000016b6abefc70_0 .net "q", 0 0, L_0000016b6ab72df0;  alias, 1 drivers
+v0000016b6abef9f0_0 .net "r", 0 0, L_0000016b6abf0cd0;  alias, 1 drivers
+# The file index is used to find the file name in the following table.
+:file_names 3;
+    "N/A";
+    "<interactive>";
+    "halfadder.v";

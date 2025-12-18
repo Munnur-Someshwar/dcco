@@ -1,0 +1,120 @@
+#! /d/a/fpga-toolchain-build/fpga-toolchain-build/iverilog/_install/bin/vvp
+:ivl_version "11.0 (stable)" "(d3b0992)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision - 12;
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\system.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\PROGRA~3\CHOCOL~1\lib\iverilog\tools\lib\ivl\va_math.vpi";
+S_000001dc43d4aeb0 .scope module, "tb_ha_nand" "tb_ha_nand" 2 3;
+ .timescale -9 -12;
+v000001dc43da7c70_0 .var "a", 0 0;
+v000001dc43da7e50_0 .var "b", 0 0;
+v000001dc43da7ef0_0 .net "carry", 0 0, L_000001dc43d53e80;  1 drivers
+v000001dc43daa7f0_0 .net "sum", 0 0, L_000001dc43d54430;  1 drivers
+S_000001dc43e1d5f0 .scope module, "uut" "half_adder_nand" 2 7, 3 10 0, S_000001dc43d4aeb0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "a";
+    .port_info 1 /INPUT 1 "b";
+    .port_info 2 /OUTPUT 1 "sum";
+    .port_info 3 /OUTPUT 1 "carry";
+v000001dc43da79f0_0 .net "a", 0 0, v000001dc43da7c70_0;  1 drivers
+v000001dc43da8670_0 .net "b", 0 0, v000001dc43da7e50_0;  1 drivers
+v000001dc43da7d10_0 .net "carry", 0 0, L_000001dc43d53e80;  alias, 1 drivers
+v000001dc43da7b30_0 .net "sum", 0 0, L_000001dc43d54430;  alias, 1 drivers
+v000001dc43da7db0_0 .net "w1", 0 0, L_000001dc43d23360;  1 drivers
+v000001dc43da8170_0 .net "w2", 0 0, L_000001dc43d53b60;  1 drivers
+v000001dc43da7bd0_0 .net "w3", 0 0, L_000001dc43d543c0;  1 drivers
+S_000001dc43e1d780 .scope module, "g1" "my_nand" 3 17, 3 2 0, S_000001dc43e1d5f0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_000001dc43d23120 .functor AND 1, v000001dc43da7c70_0, v000001dc43da7e50_0, C4<1>, C4<1>;
+L_000001dc43d23360 .functor NOT 1, L_000001dc43d23120, C4<0>, C4<0>, C4<0>;
+v000001dc43d4b040_0 .net *"_ivl_0", 0 0, L_000001dc43d23120;  1 drivers
+v000001dc43d55880_0 .net "p", 0 0, v000001dc43da7c70_0;  alias, 1 drivers
+v000001dc43d48a70_0 .net "q", 0 0, v000001dc43da7e50_0;  alias, 1 drivers
+v000001dc43e1d910_0 .net "r", 0 0, L_000001dc43d23360;  alias, 1 drivers
+S_000001dc43d22a80 .scope module, "g2" "my_nand" 3 20, 3 2 0, S_000001dc43e1d5f0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_000001dc43d53af0 .functor AND 1, v000001dc43da7c70_0, L_000001dc43d23360, C4<1>, C4<1>;
+L_000001dc43d53b60 .functor NOT 1, L_000001dc43d53af0, C4<0>, C4<0>, C4<0>;
+v000001dc43e1d9b0_0 .net *"_ivl_0", 0 0, L_000001dc43d53af0;  1 drivers
+v000001dc43da8030_0 .net "p", 0 0, v000001dc43da7c70_0;  alias, 1 drivers
+v000001dc43da8710_0 .net "q", 0 0, L_000001dc43d23360;  alias, 1 drivers
+v000001dc43da8210_0 .net "r", 0 0, L_000001dc43d53b60;  alias, 1 drivers
+S_000001dc43d22c10 .scope module, "g3" "my_nand" 3 21, 3 2 0, S_000001dc43e1d5f0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_000001dc43d53bd0 .functor AND 1, L_000001dc43d23360, v000001dc43da7e50_0, C4<1>, C4<1>;
+L_000001dc43d543c0 .functor NOT 1, L_000001dc43d53bd0, C4<0>, C4<0>, C4<0>;
+v000001dc43da82b0_0 .net *"_ivl_0", 0 0, L_000001dc43d53bd0;  1 drivers
+v000001dc43da78b0_0 .net "p", 0 0, L_000001dc43d23360;  alias, 1 drivers
+v000001dc43da8350_0 .net "q", 0 0, v000001dc43da7e50_0;  alias, 1 drivers
+v000001dc43da83f0_0 .net "r", 0 0, L_000001dc43d543c0;  alias, 1 drivers
+S_000001dc43d22da0 .scope module, "g4" "my_nand" 3 24, 3 2 0, S_000001dc43e1d5f0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_000001dc43d53e10 .functor AND 1, L_000001dc43d53b60, L_000001dc43d543c0, C4<1>, C4<1>;
+L_000001dc43d54430 .functor NOT 1, L_000001dc43d53e10, C4<0>, C4<0>, C4<0>;
+v000001dc43da8490_0 .net *"_ivl_0", 0 0, L_000001dc43d53e10;  1 drivers
+v000001dc43da7950_0 .net "p", 0 0, L_000001dc43d53b60;  alias, 1 drivers
+v000001dc43da7f90_0 .net "q", 0 0, L_000001dc43d543c0;  alias, 1 drivers
+v000001dc43da8530_0 .net "r", 0 0, L_000001dc43d54430;  alias, 1 drivers
+S_000001dc43da8870 .scope module, "g5" "my_nand" 3 27, 3 2 0, S_000001dc43e1d5f0;
+ .timescale 0 0;
+    .port_info 0 /INPUT 1 "p";
+    .port_info 1 /INPUT 1 "q";
+    .port_info 2 /OUTPUT 1 "r";
+L_000001dc43d54200 .functor AND 1, L_000001dc43d23360, L_000001dc43d23360, C4<1>, C4<1>;
+L_000001dc43d53e80 .functor NOT 1, L_000001dc43d54200, C4<0>, C4<0>, C4<0>;
+v000001dc43da80d0_0 .net *"_ivl_0", 0 0, L_000001dc43d54200;  1 drivers
+v000001dc43da85d0_0 .net "p", 0 0, L_000001dc43d23360;  alias, 1 drivers
+v000001dc43da7a90_0 .net "q", 0 0, L_000001dc43d23360;  alias, 1 drivers
+v000001dc43da87b0_0 .net "r", 0 0, L_000001dc43d53e80;  alias, 1 drivers
+    .scope S_000001dc43d4aeb0;
+T_0 ;
+    %vpi_call 2 13 "$display", "A B | Sum Carry" {0 0 0};
+    %vpi_call 2 14 "$display", "----------" {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001dc43da7c70_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001dc43da7e50_0, 0, 1;
+    %delay 10000, 0;
+    %vpi_call 2 16 "$display", "%b %b |  %b     %b", v000001dc43da7c70_0, v000001dc43da7e50_0, v000001dc43daa7f0_0, v000001dc43da7ef0_0 {0 0 0};
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001dc43da7c70_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001dc43da7e50_0, 0, 1;
+    %delay 10000, 0;
+    %vpi_call 2 17 "$display", "%b %b |  %b     %b", v000001dc43da7c70_0, v000001dc43da7e50_0, v000001dc43daa7f0_0, v000001dc43da7ef0_0 {0 0 0};
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001dc43da7c70_0, 0, 1;
+    %pushi/vec4 0, 0, 1;
+    %store/vec4 v000001dc43da7e50_0, 0, 1;
+    %delay 10000, 0;
+    %vpi_call 2 18 "$display", "%b %b |  %b     %b", v000001dc43da7c70_0, v000001dc43da7e50_0, v000001dc43daa7f0_0, v000001dc43da7ef0_0 {0 0 0};
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001dc43da7c70_0, 0, 1;
+    %pushi/vec4 1, 0, 1;
+    %store/vec4 v000001dc43da7e50_0, 0, 1;
+    %delay 10000, 0;
+    %vpi_call 2 19 "$display", "%b %b |  %b     %b", v000001dc43da7c70_0, v000001dc43da7e50_0, v000001dc43daa7f0_0, v000001dc43da7ef0_0 {0 0 0};
+    %vpi_call 2 21 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "tbhalfadder.v";
+    "halfadder.v";

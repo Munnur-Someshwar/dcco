@@ -1,0 +1,97 @@
+$date
+	Wed Dec 17 20:58:18 2025
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_full_adder $end
+$var wire 1 ! sum $end
+$var wire 1 " cout $end
+$var reg 1 # a $end
+$var reg 1 $ b $end
+$var reg 1 % cin $end
+$scope module uut $end
+$var wire 1 # a $end
+$var wire 1 $ b $end
+$var wire 1 % cin $end
+$var wire 1 ! sum $end
+$var wire 1 " cout $end
+$scope module cout_mux $end
+$var wire 1 & i0 $end
+$var wire 1 % i1 $end
+$var wire 1 % i2 $end
+$var wire 1 ' i3 $end
+$var wire 1 $ s0 $end
+$var wire 1 # s1 $end
+$var wire 1 " y $end
+$upscope $end
+$scope module sum_mux $end
+$var wire 1 % i0 $end
+$var wire 1 ( i1 $end
+$var wire 1 ) i2 $end
+$var wire 1 % i3 $end
+$var wire 1 $ s0 $end
+$var wire 1 # s1 $end
+$var wire 1 ! y $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+#0
+$dumpvars
+1)
+1(
+1'
+0&
+0%
+0$
+0#
+0"
+0!
+$end
+#10000
+1!
+0(
+0)
+1%
+#20000
+1!
+1(
+1)
+1$
+0%
+#30000
+0!
+1"
+0(
+0)
+1%
+#40000
+1!
+0"
+1(
+1)
+1#
+0$
+0%
+#50000
+0!
+1"
+0(
+0)
+1%
+#60000
+0!
+1(
+1)
+1$
+0%
+#70000
+1!
+0(
+0)
+1%
+#80000
